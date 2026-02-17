@@ -1,0 +1,14 @@
+names:
+  0: Longitudinal Crack
+  1: Transverse Crack
+  2: Alligator Crack
+  3: Repaired Crack
+  4: Pothole
+  5: Pedestrian Crossing Blur
+  6: Lane Line Blur
+  7: Manhole Cover
+  8: Patchy Road
+  9: Rutting
+path: .
+train: /Users/mac/internship-ml-2026-v1/dataset/internship_dataset/images/train
+val: /Users/mac/internship-ml-2026-v1/dataset/internship_dataset/images/val

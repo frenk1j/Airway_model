@@ -1,0 +1,14 @@
+model:
+  type: yolov11  # or yolov8, depending on your project
+  task: detect   # or segment, classify, etc.
+
+local:
+  data_dir: ./data
+  output_dir: ./runs
+  weights_dir: ./weights
+
+training:
+  epochs: 100
+  batch_size: 8
+  image_size: 640
+  device: mps  # For M1 Mac GPU acceleration
